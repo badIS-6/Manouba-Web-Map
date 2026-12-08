@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Points of Interest in Manouba</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Points of Interest in Manouba</h1>
+  </header>
+
+  <main class="container">
+    <div id="map"></div>
+
+    <aside id="info-panel">
+      <div class="filter-box">
+        <label for="category-filter">Category:</label>
+        <select id="category-filter">
+          <option value="All">All</option>
+          <option value="Education">Education</option>
+          <option value="Health">Health</option>
+          <option value="Food">Food</option>
+          <option value="Culture">Culture</option>
+          <option value="Services">Services</option>
+        </select>
+      </div>
+
+      <section id="details-section">
+        <h2>Details</h2>
+        <p id="placeholder-msg">Click a marker or a list item to view POI details.</p>
+
+        <div id="poi-details" class="hidden">
+          <h3 id="poi-name"></h3>
+          <span id="poi-category" class="badge"></span>
+          <p id="poi-description"></p>
+          <p><strong>Address:</strong> <span id="poi-address"></span></p>
+          <p><strong>Opening hours:</strong> <span id="poi-hours"></span></p>
+          <button id="zoom-btn" type="button">Zoom to location</button>
+        </div>
+      </section>
+
+      <section id="list-section">
+        <h2>All POIs</h2>
+        <ul id="poi-list"></ul>
+      </section>
+    </aside>
+  </main>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
